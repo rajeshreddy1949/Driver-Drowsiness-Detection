@@ -1,0 +1,6 @@
+{
+  "name": "Driver Drowsiness Detection System",
+  "description": "Real-time driver monitoring application utilizing eye-state monitoring, yawning detection, and automated alarms for road safety.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
